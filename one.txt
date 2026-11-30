@@ -1,1 +1,1 @@
-Hello guys. Testing how fetch works.
+Merge process between main and staging
